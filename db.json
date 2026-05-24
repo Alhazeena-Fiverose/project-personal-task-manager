@@ -1,0 +1,61 @@
+{
+  "users": [
+    {
+      "name": "Alhazeena Fiverose",
+      "email": "alhazeenafiverose28@gmail.com",
+      "password": "Hello@12345",
+      "id": "s4N8DjmUuGc"
+    }
+  ],
+  "tasks": [
+    {
+      "title": "Assignment",
+      "description": "This task is about completing my assignment on time.It includes planning,researching and submitting before the deadline.",
+      "dueDate": "2026-05-31",
+      "priority": "High",
+      "completed": false,
+      "id": "xUUw7O0aN6A"
+    },
+    {
+      "title": "Prepare for Interview",
+      "description": "This task involves preparing for interviews by practising coding problems,revising Javascript concepts and improving communication skills.",
+      "dueDate": "2026-06-10",
+      "priority": "High",
+      "completed": false,
+      "id": "XINDWotSWXU"
+    },
+    {
+      "title": "Workout",
+      "description": "This task is about maintaining physical fitness by doing daily exercise",
+      "dueDate": "2026-05-20",
+      "priority": "Medium",
+      "completed": false,
+      "id": "FsqCZ08DfTY"
+    },
+    {
+      "title": "Buy Groceries",
+      "description": "This task is about purchasing necessary household items like vegetables,fruits and daily essantials.",
+      "dueDate": "2026-06-01",
+      "priority": "Medium",
+      "completed": false,
+      "id": "bPB3ckgMIBE"
+    },
+    {
+      "title": "Clean Room",
+      "description": "This task involves  oraganizing and cleaning the room when free",
+      "dueDate": "2026-05-30",
+      "priority": "Low",
+      "completed": false,
+      "id": "vZY2rLCDE1g"
+    },
+    {
+      "title": "Listen to Music",
+      "description": "This task is about relaxing by listening to music during free time.",
+      "dueDate": "2026-05-20",
+      "priority": "Low",
+      "completed": false,
+      "id": "ZmEq-KYozBQ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
